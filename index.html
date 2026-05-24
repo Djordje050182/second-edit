@@ -104,6 +104,7 @@
     font-weight: 400;
     letter-spacing: 0.06em;
     color: var(--charcoal);
+    white-space: nowrap;
   }
 
   .logo span {
@@ -913,6 +914,8 @@
     header { padding: 1.25rem var(--space-md); }
     header.scrolled { padding: 0.875rem var(--space-md); }
     nav a:not(:last-child) { display: none; }
+    .nav-cta-full { display: none; }
+    .nav-cta-short { display: inline-block !important; }
     .props-grid { grid-template-columns: 1fr; }
     .steps-grid { grid-template-columns: 1fr 1fr; }
     .quiz-cards { grid-template-columns: repeat(2, 1fr); }
@@ -945,7 +948,8 @@
   <nav>
     <a href="#how">How it works</a>
     <a href="#pricing">Pricing</a>
-    <a href="#quiz" class="btn btn-primary" style="padding:0.6em 1.4em;">Start your style profile</a>
+    <a href="#quiz" class="btn btn-primary nav-cta-full" style="padding:0.6em 1.4em;">Start your style profile</a>
+    <a href="#quiz" class="btn btn-primary nav-cta-short" style="display:none;padding:0.6em 1.1em;">Begin</a>
   </nav>
 </header>
 
